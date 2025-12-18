@@ -1,0 +1,118 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(180deg, #0f0f0f, #1a1a1a);
+  color: #eee;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background-size: cover;
+  background-position: center;
+}
+
+body.classic .hero {
+  background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://en.wikiquote.org/wiki/Black');
+}
+
+body.norse .hero {
+  background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://en.wikiquote.org/wiki/Black');
+}
+
+body.ragnarok .hero {
+  background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://en.wikiquote.org/wiki/Black');
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background-color: #000;
+  padding: 1rem;
+  border-bottom: 2px solid #b30000;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 0.5rem 0.75rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  color: #b30000;
+  transform: translateY(-2px);
+}
+
+nav a.active {
+  color: #b30000;
+  border-bottom: 2px solid #b30000;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 3rem 2rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid #b30000;
+  padding-left: 1rem;
+}
+
+p {
+  margin-bottom: 1.5rem;
+}
+
+ul {
+  margin-left: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+img {
+  width: 100%;
+  margin: 2rem 0;
+  border-radius: 10px;
+  border: 2px solid #333;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+footer {
+  background-color: #000;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
